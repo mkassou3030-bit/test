@@ -1,0 +1,43 @@
+{
+  "name": "conjugopro",
+  "version": "1.0.0",
+  "description": "Generateur d'exercices de conjugaison pour le primaire marocain - Propulse par OpenRouter x Claude",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve . -p 3000 --single",
+    "dev": "npx live-server --port=3000 --open=index.html",
+    "preview": "npx serve . -p 8080",
+    "build": "echo 'Projet statique - aucun build requis. Ouvrez index.html dans votre navigateur.'"
+  },
+  "keywords": [
+    "conjugaison",
+    "francais",
+    "primaire",
+    "maroc",
+    "education",
+    "exercices",
+    "openrouter",
+    "claude",
+    "ia"
+  ],
+  "author": "ConjugoPro",
+  "license": "MIT",
+  "homepage": ".",
+  "dependencies": {},
+  "devDependencies": {
+    "serve": "^14.2.3",
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ton-compte/conjugopro.git"
+  },
+  "browserslist": [
+    ">0.2%",
+    "not dead",
+    "not op_mini all"
+  ]
+}
